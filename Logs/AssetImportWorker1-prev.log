@@ -1,0 +1,900 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.2/respin/6000.2.6f2-cc51a95c03' branch; Version is '6000.2.6f2 (4a4dcaec6541) revision 4869578'; Using compiler version '194234433'; Build Type 'Release'
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-detnt" at "2025-11-10T10:12:17.2007789Z"
+OS: 'Windows 11  (10.0.26100) 64bit Professional' Language: 'en' Physical Memory: 28524 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+Date: 2025-11-10T10:12:17Z
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.2.6f2\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker1
+-projectPath
+D:/Projects/rally-crowd-system
+-logFile
+Logs/AssetImportWorker1.log
+-srvPort
+59082
+-licensingIpc
+LicenseClient-detnt
+-job-worker-count
+5
+-background-job-worker-count
+8
+-gc-helper-count
+1
+-name
+AssetImport
+Successfully changed project path to: D:/Projects/rally-crowd-system
+D:/Projects/rally-crowd-system
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gfx=262144"
+Player connection [26044]  Target information:
+
+Player connection [26044]  * "[IP] 192.168.50.100 [Port] 0 [Flags] 2 [Guid] 4033791478 [EditorId] 4033791478 [Version] 1048832 [Id] WindowsEditor(7,domin-legion) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [26044] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [26044] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 5
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 16148, path: "C:/Program Files/Unity Hub/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.17.3+a4e98f1
+  Session Id:              9779fe92ec5f4c91b0c8aa9bf6d82144
+  Correlation Id:          6bb4adb4d7e6271260e2b2b51360ff15
+  External correlation Id: 1134329685853086413
+  Machine Id:              Apn05tde1exPw8p8whPptQtF+2M=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-detnt" (connect: 0.00s, validation: 0.00s, handshake: 0.04s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-detnt-notifications" at "2025-11-10T10:12:17.2470568Z"
+[Licensing::Module] Licensing Background thread has ended after 0.05s
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 2.83 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 6000.2.6f2 (4a4dcaec6541)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.2.6f2/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path D:/Projects/rally-crowd-system/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.1]
+    Renderer:        NVIDIA GeForce RTX 3060 Laptop GPU (ID=0x2560)
+    Vendor:          NVIDIA
+    VRAM:            5996 MB
+    App VRAM Budget: 5228 MB
+    Driver:          32.0.15.8129
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.2.6f2/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.2.6f2/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.2.6f2/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56712
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.2.6f2/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.2.6f2/Editor/Data/PlaybackEngines/LinuxStandaloneSupport/UnityEditor.LinuxStandalone.Extensions.dll
+Registered in 0.003173 seconds.
+- Loaded All Assemblies, in  0.444 seconds
+Native extension for LinuxStandalone target not found
+Native extension for WindowsStandalone target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.651 seconds
+Domain Reload Profiling: 1092ms
+	BeginReloadAssembly (134ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (1ms)
+	RebuildCommonClasses (38ms)
+	RebuildNativeTypeToScriptingClass (14ms)
+	initialDomainReloadingComplete (59ms)
+	LoadAllAssembliesAndSetupDomain (195ms)
+		LoadAssemblies (131ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (192ms)
+			TypeCache.Refresh (190ms)
+				TypeCache.ScanAssembly (169ms)
+			BuildScriptInfoCaches (0ms)
+			ResolveRequiredComponents (1ms)
+	FinalizeReload (651ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (554ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (95ms)
+			SetLoadedEditorAssemblies (15ms)
+			BeforeProcessingInitializeOnLoad (127ms)
+			ProcessInitializeOnLoadAttributes (220ms)
+			ProcessInitializeOnLoadMethodAttributes (96ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (1ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 7971547641920-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+- Loaded All Assemblies, in  1.200 seconds
+Refreshing native plugins compatible for Editor in 1.15 ms, found 3 plugins.
+Native extension for LinuxStandalone target not found
+Native extension for WindowsStandalone target not found
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.172 seconds
+Domain Reload Profiling: 2368ms
+	BeginReloadAssembly (324ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (13ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (48ms)
+	RebuildCommonClasses (75ms)
+	RebuildNativeTypeToScriptingClass (21ms)
+	initialDomainReloadingComplete (57ms)
+	LoadAllAssembliesAndSetupDomain (718ms)
+		LoadAssemblies (513ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (375ms)
+			TypeCache.Refresh (290ms)
+				TypeCache.ScanAssembly (273ms)
+			BuildScriptInfoCaches (66ms)
+			ResolveRequiredComponents (14ms)
+	FinalizeReload (1173ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (886ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (7ms)
+			SetLoadedEditorAssemblies (5ms)
+			BeforeProcessingInitializeOnLoad (182ms)
+			ProcessInitializeOnLoadAttributes (598ms)
+			ProcessInitializeOnLoadMethodAttributes (78ms)
+			AfterProcessingInitializeOnLoad (15ms)
+			EditorAssembliesLoaded (1ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (11ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
+Refreshing native plugins compatible for Editor in 1.09 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6122 unused Assets / (5.4 MB). Loaded Objects now: 6817.
+Memory consumption went from 129.9 MB to 124.6 MB.
+Total: 23.574600 ms (FindLiveObjects: 0.936200 ms CreateObjectMapping: 1.702300 ms MarkObjects: 7.999700 ms  DeleteObjects: 12.934600 ms)
+
+========================================================================
+Received Import Request.
+  Time since last request: 247975.096022 seconds.
+  path: Assets/Settings/Mobile_RPAsset.asset
+  artifactKey: Guid(5e6cbd92db86f4b18aec3ed561671858) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Settings/Mobile_RPAsset.asset using Guid(5e6cbd92db86f4b18aec3ed561671858) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '62fad791340da3cea6d2470c6de5d831') in 0.384137 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Settings/Mobile_Renderer.asset
+  artifactKey: Guid(65bc7dbf4170f435aa868c779acfb082) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Settings/Mobile_Renderer.asset using Guid(65bc7dbf4170f435aa868c779acfb082) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '0d76ac5401dada9c0c84b4907172b4cd') in 0.0474861 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000041 seconds.
+  path: Assets/Settings/SampleSceneProfile.asset
+  artifactKey: Guid(10fc4df2da32a41aaa32d77bc913491c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Settings/SampleSceneProfile.asset using Guid(10fc4df2da32a41aaa32d77bc913491c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd0fee0bd59d80a6097704c8be35e62db') in 0.0144274 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Scenes/SampleScene.unity
+  artifactKey: Guid(99c9720ab356a0642a771bea13969a05) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Scenes/SampleScene.unity using Guid(99c9720ab356a0642a771bea13969a05) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '7e9f60afd35372e093b93d462e57c3bf') in 0.0164838 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Settings/PC_RPAsset.asset
+  artifactKey: Guid(4b83569d67af61e458304325a23e5dfd) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Settings/PC_RPAsset.asset using Guid(4b83569d67af61e458304325a23e5dfd) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd55115243ebb41a20ace0ad0192e99be') in 0.0288338 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Settings/PC_Renderer.asset
+  artifactKey: Guid(f288ae1f4751b564a96ac7587541f7a2) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Settings/PC_Renderer.asset using Guid(f288ae1f4751b564a96ac7587541f7a2) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '7ef82716ad4124df1cc8172bd4b3d810') in 0.0235821 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Settings/DefaultVolumeProfile.asset
+  artifactKey: Guid(ab09877e2e707104187f6f83e2f62510) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Settings/DefaultVolumeProfile.asset using Guid(ab09877e2e707104187f6f83e2f62510) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '2bada784545e02f23b8ef840f73945fe') in 0.0207739 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 1.20 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6139 unused Assets / (4.9 MB). Loaded Objects now: 6846.
+Memory consumption went from 130.7 MB to 125.9 MB.
+Total: 10.560500 ms (FindLiveObjects: 1.214100 ms CreateObjectMapping: 0.925100 ms MarkObjects: 6.100600 ms  DeleteObjects: 2.318300 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time since last request: 66.350462 seconds.
+  path: Assets/Scripts/Utils
+  artifactKey: Guid(25bb2e46e5734a3cb4222ac163ea87b1) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Scripts/Utils using Guid(25bb2e46e5734a3cb4222ac163ea87b1) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '19911825a0f1d1e0abeaab36bcce02e0') in 0.0145407 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Scripts/Utils/RandomUtils.cs
+  artifactKey: Guid(4f27b305d18e4dd3b2c34b586695b881) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Scripts/Utils/RandomUtils.cs using Guid(4f27b305d18e4dd3b2c34b586695b881) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a013c1bfdd6c8f7205df74345f8372e6') in 0.0266857 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Scripts/Crowd/CrowdManager.cs
+  artifactKey: Guid(530cabd0c4e442d182e20c4da2eefe32) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Scripts/Crowd/CrowdManager.cs using Guid(530cabd0c4e442d182e20c4da2eefe32) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f5168bd6562a3557a2d61c3fe01cf2fb') in 0.0155349 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Scripts/Utils/SamplingUtils.cs
+  artifactKey: Guid(458c181c2783465ea61ebe75ce354770) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Scripts/Utils/SamplingUtils.cs using Guid(458c181c2783465ea61ebe75ce354770) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '46542d4f2d88feaf873630c798ab08fd') in 0.0139091 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000050 seconds.
+  path: Assets/Prefabs
+  artifactKey: Guid(d9aa1d6d639c1cb4299a611fa1d4edff) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Prefabs using Guid(d9aa1d6d639c1cb4299a611fa1d4edff) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6e1eff32a0ca013706469c5a1f48a5bd') in 0.0147129 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Materials
+  artifactKey: Guid(25fcdc11c61f0ac45b489bcd9e40d57f) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Materials using Guid(25fcdc11c61f0ac45b489bcd9e40d57f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '8548fbc64cb22882caffd56b360f29c3') in 0.0132304 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Textures/grid-gray.png
+  artifactKey: Guid(3530920c8f0e9ed4a9fc352cb0043734) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Textures/grid-gray.png using Guid(3530920c8f0e9ed4a9fc352cb0043734) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '19582013fb22f03a99e175cd23e7227a') in 0.0573694 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Materials/GroundPlane.mat
+  artifactKey: Guid(102ce2fe5171e534090de601a10c5c1e) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Materials/GroundPlane.mat using Guid(102ce2fe5171e534090de601a10c5c1e) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ca8838bf3da3bd1ad9dd58d26c143455') in 0.0441703 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 7
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000076 seconds.
+  path: Assets/Textures/grid-white.png
+  artifactKey: Guid(4ca1516dad83a384b9eb4fdacd37e6ae) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Textures/grid-white.png using Guid(4ca1516dad83a384b9eb4fdacd37e6ae) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '49c901f01796182001b4c2003bb81af0') in 0.0282663 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000071 seconds.
+  path: Assets/Scripts/Crowd/MovingBodyCrowdPusher.cs
+  artifactKey: Guid(b24c4a436dd34bb0a7dd5a93f5117321) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Scripts/Crowd/MovingBodyCrowdPusher.cs using Guid(b24c4a436dd34bb0a7dd5a93f5117321) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '140f7bd3d0cb2136f7288887e85ca9e5') in 0.0202263 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Resources/DOTweenSettings.asset
+  artifactKey: Guid(0b9ddc154ced81e4392ed78e4e03a421) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Resources/DOTweenSettings.asset using Guid(0b9ddc154ced81e4392ed78e4e03a421) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '537e7147332f3c392bd77cb006440ad6') in 0.0157499 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Models/road-looped.fbx
+  artifactKey: Guid(db15fcbc29e7f254cb1417fb6759b253) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Models/road-looped.fbx using Guid(db15fcbc29e7f254cb1417fb6759b253) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '18208867a98c8851927d0ff60ae83329') in 0.0796405 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 7
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Audio/crowd-cheering.mp3
+  artifactKey: Guid(772d8ba663213144189e1b7ec0849012) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Audio/crowd-cheering.mp3 using Guid(772d8ba663213144189e1b7ec0849012) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '17a362e4db495ea1c54092c6f9d4b72e') in 0.0354992 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Shaders/CrowdCharacter.shadergraph
+  artifactKey: Guid(632ea348becb9a44989c00b76a70bf31) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Shaders/CrowdCharacter.shadergraph using Guid(632ea348becb9a44989c00b76a70bf31) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'e2a7ab20fd6adcc57384172a60b792ba') in 0.0263684 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 5
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000060 seconds.
+  path: Assets/Scripts/Crowd/CrowdActiveAudioListener.cs
+  artifactKey: Guid(f9f33ca554a74c7c8903847bd4886e81) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Scripts/Crowd/CrowdActiveAudioListener.cs using Guid(f9f33ca554a74c7c8903847bd4886e81) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '2ee3ff28fde9c5e20687f5e1b883056d') in 0.015695 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Scripts/DevelopmentStuff/FpsCounter.cs
+  artifactKey: Guid(ed9b1c40f39944509ac788e2f6d6a57a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Scripts/DevelopmentStuff/FpsCounter.cs using Guid(ed9b1c40f39944509ac788e2f6d6a57a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '73c512119ddb5e4b8c103f9a97cbf3c9') in 0.0184597 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/Scripts/Crowd/CrowdPusher.cs
+  artifactKey: Guid(66faa3d179574a8b8145f1bfb056f397) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Scripts/Crowd/CrowdPusher.cs using Guid(66faa3d179574a8b8145f1bfb056f397) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '219e9a184b93c827a35604169a7e2c82') in 0.0174176 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Scenes
+  artifactKey: Guid(9c53962885c2c4f449125a979d6ad240) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Scenes using Guid(9c53962885c2c4f449125a979d6ad240) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'e9b367e3fad12e6d3e7a104dc019b9c7') in 0.0186744 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Shaders/TriPlanar WorldSpace.shadergraph
+  artifactKey: Guid(97eee26053c11ce40adbbc306f7c0638) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Shaders/TriPlanar WorldSpace.shadergraph using Guid(97eee26053c11ce40adbbc306f7c0638) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b8833a3b97a72dd0ed503684481a069a') in 0.0209105 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 5
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Prefabs/Wheel.prefab
+  artifactKey: Guid(85703a4cfd7aebd458e2b0c831d0197a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Prefabs/Wheel.prefab using Guid(85703a4cfd7aebd458e2b0c831d0197a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '4ce314ccf488461110952765da9924db') in 0.0159026 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 12
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Textures/MorningSkyHDRI004A_4K-TONEMAPPED.jpg
+  artifactKey: Guid(b3540f01b80d0f5488261baa1aacc34f) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Textures/MorningSkyHDRI004A_4K-TONEMAPPED.jpg using Guid(b3540f01b80d0f5488261baa1aacc34f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '3808a2e7ea61602ddaf9e271fae44aea') in 0.0264537 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Scripts/Input
+  artifactKey: Guid(35cbafbcacdbd774eaa2b3b2be448ff0) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Scripts/Input using Guid(35cbafbcacdbd774eaa2b3b2be448ff0) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '86bac533e5b9a619c1087e0933cd3fe1') in 0.0144296 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Input
+  artifactKey: Guid(f275ff9060c8deb4fa773d26c1728d23) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Input using Guid(f275ff9060c8deb4fa773d26c1728d23) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'e5d1316ad241c10cddf0612940e85f10') in 0.0143983 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/Audio
+  artifactKey: Guid(6d0751e4042a6344f99811de309fcb8d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Audio using Guid(6d0751e4042a6344f99811de309fcb8d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '84b53bc1f86f85e528155edee3b52189') in 0.0010128 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Input/InputSystem_Actions.inputactions
+  artifactKey: Guid(052faaac586de48259a63d0c4782560b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Input/InputSystem_Actions.inputactions using Guid(052faaac586de48259a63d0c4782560b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c75e32e733ee85bffa8464ba12e29125') in 0.242078 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 24
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Settings
+  artifactKey: Guid(709f11a7f3c4041caa4ef136ea32d874) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Settings using Guid(709f11a7f3c4041caa4ef136ea32d874) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '573f0ea33015413bd5e174a3bfcd76da') in 0.0165712 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Scripts/Crowd/CrowdExciter.cs
+  artifactKey: Guid(fbc1e631d94a43c4b8c35084de362638) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Scripts/Crowd/CrowdExciter.cs using Guid(fbc1e631d94a43c4b8c35084de362638) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '9faf8553bcd6f117f3ee2131dedf6718') in 0.0158437 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000042 seconds.
+  path: Assets/Prefabs/Road/road-hill-wall-curved.prefab
+  artifactKey: Guid(fa1ccb295185e8a4fa0f8cabb6760e08) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Prefabs/Road/road-hill-wall-curved.prefab using Guid(fa1ccb295185e8a4fa0f8cabb6760e08) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b41f6b0cd1816fbf91d01004436a7c19') in 0.03284 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 16
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/Scripts
+  artifactKey: Guid(85f73e99fadee3543ad163ca715c6137) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Scripts using Guid(85f73e99fadee3543ad163ca715c6137) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ee170f9689070a15d6f83d34643acda1') in 0.0161013 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Data
+  artifactKey: Guid(a8c3d1ce2ef3f654099aaaaccb106854) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Data using Guid(a8c3d1ce2ef3f654099aaaaccb106854) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '8125f16eb50ebf82112c348baad0f88b') in 0.0160286 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Scripts/Crowd/CrowdCharacter.cs
+  artifactKey: Guid(a967805a1c77404aa8bf93463e1143a1) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Scripts/Crowd/CrowdCharacter.cs using Guid(a967805a1c77404aa8bf93463e1143a1) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '965320ca4238e449601bdf78c601763b') in 0.0149245 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/Materials/CrowdCharacter.mat
+  artifactKey: Guid(521140121d8a4f94fbcdcf53e84fda72) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Materials/CrowdCharacter.mat using Guid(521140121d8a4f94fbcdcf53e84fda72) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'fd4bfc09c87e22da4a551e7d4cb88ea3') in 0.0233357 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Scripts/Camera/SimpleFollowTransformCamera.cs
+  artifactKey: Guid(0783f8f75d994bf3aedb7551ab1720c7) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Scripts/Camera/SimpleFollowTransformCamera.cs using Guid(0783f8f75d994bf3aedb7551ab1720c7) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '061405a3b877b31c4e27cd977f5807d0') in 0.0145519 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Scenes/Development Scene.unity
+  artifactKey: Guid(acaebfbb0f5ef6046be022e95c414ee9) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Scenes/Development Scene.unity using Guid(acaebfbb0f5ef6046be022e95c414ee9) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b2276c7b50ac6ffaa6f98a786131a223') in 0.0192789 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 1.24 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6139 unused Assets / (4.5 MB). Loaded Objects now: 6847.
+Memory consumption went from 131.4 MB to 126.9 MB.
+Total: 14.102300 ms (FindLiveObjects: 1.172300 ms CreateObjectMapping: 0.956600 ms MarkObjects: 8.755100 ms  DeleteObjects: 3.216900 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 4.33 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6138 unused Assets / (4.8 MB). Loaded Objects now: 6847.
+Memory consumption went from 133.1 MB to 128.3 MB.
+Total: 30.504000 ms (FindLiveObjects: 1.713700 ms CreateObjectMapping: 1.281600 ms MarkObjects: 23.606500 ms  DeleteObjects: 3.899300 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 1.68 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6138 unused Assets / (5.1 MB). Loaded Objects now: 6847.
+Memory consumption went from 134.9 MB to 129.8 MB.
+Total: 22.456300 ms (FindLiveObjects: 3.112700 ms CreateObjectMapping: 2.045900 ms MarkObjects: 11.125000 ms  DeleteObjects: 6.169700 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 1.47 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6138 unused Assets / (4.7 MB). Loaded Objects now: 6847.
+Memory consumption went from 136.6 MB to 131.9 MB.
+Total: 20.830400 ms (FindLiveObjects: 1.343300 ms CreateObjectMapping: 1.940600 ms MarkObjects: 14.431900 ms  DeleteObjects: 3.113000 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 1.15 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6138 unused Assets / (4.9 MB). Loaded Objects now: 6847.
+Memory consumption went from 138.3 MB to 133.5 MB.
+Total: 19.906700 ms (FindLiveObjects: 0.754600 ms CreateObjectMapping: 1.369100 ms MarkObjects: 14.760400 ms  DeleteObjects: 3.021100 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 0.95 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6138 unused Assets / (4.8 MB). Loaded Objects now: 6847.
+Memory consumption went from 140.1 MB to 135.2 MB.
+Total: 17.895300 ms (FindLiveObjects: 0.693500 ms CreateObjectMapping: 1.409200 ms MarkObjects: 10.280700 ms  DeleteObjects: 5.509900 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 1.28 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6138 unused Assets / (4.8 MB). Loaded Objects now: 6847.
+Memory consumption went from 141.8 MB to 137.0 MB.
+Total: 10.955500 ms (FindLiveObjects: 0.634500 ms CreateObjectMapping: 0.649200 ms MarkObjects: 7.217300 ms  DeleteObjects: 2.453000 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 0.83 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6138 unused Assets / (4.6 MB). Loaded Objects now: 6847.
+Memory consumption went from 143.5 MB to 138.9 MB.
+Total: 11.822500 ms (FindLiveObjects: 0.847600 ms CreateObjectMapping: 0.501300 ms MarkObjects: 7.715500 ms  DeleteObjects: 2.755900 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 0.94 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6138 unused Assets / (4.5 MB). Loaded Objects now: 6847.
+Memory consumption went from 145.2 MB to 140.8 MB.
+Total: 13.374400 ms (FindLiveObjects: 0.754100 ms CreateObjectMapping: 0.550700 ms MarkObjects: 8.436700 ms  DeleteObjects: 3.630500 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 0.82 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6138 unused Assets / (4.6 MB). Loaded Objects now: 6847.
+Memory consumption went from 147.0 MB to 142.3 MB.
+Total: 15.484200 ms (FindLiveObjects: 2.246300 ms CreateObjectMapping: 1.515200 ms MarkObjects: 8.872600 ms  DeleteObjects: 2.848800 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 0.88 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6138 unused Assets / (4.7 MB). Loaded Objects now: 6847.
+Memory consumption went from 148.7 MB to 144.0 MB.
+Total: 17.372600 ms (FindLiveObjects: 1.369700 ms CreateObjectMapping: 1.301000 ms MarkObjects: 11.406300 ms  DeleteObjects: 3.293600 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 1.11 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6138 unused Assets / (4.7 MB). Loaded Objects now: 6847.
+Memory consumption went from 150.4 MB to 145.8 MB.
+Total: 13.006800 ms (FindLiveObjects: 0.653900 ms CreateObjectMapping: 0.607700 ms MarkObjects: 8.623100 ms  DeleteObjects: 3.120700 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 1.03 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6138 unused Assets / (5.6 MB). Loaded Objects now: 6847.
+Memory consumption went from 152.2 MB to 146.6 MB.
+Total: 16.218100 ms (FindLiveObjects: 0.854400 ms CreateObjectMapping: 0.676900 ms MarkObjects: 8.931000 ms  DeleteObjects: 5.753600 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 0.93 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6138 unused Assets / (5.4 MB). Loaded Objects now: 6847.
+Memory consumption went from 153.9 MB to 148.5 MB.
+Total: 13.816100 ms (FindLiveObjects: 0.675300 ms CreateObjectMapping: 0.712200 ms MarkObjects: 9.050400 ms  DeleteObjects: 3.376000 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 0.89 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6138 unused Assets / (5.0 MB). Loaded Objects now: 6847.
+Memory consumption went from 155.6 MB to 150.6 MB.
+Total: 14.952500 ms (FindLiveObjects: 0.831200 ms CreateObjectMapping: 0.893200 ms MarkObjects: 9.997800 ms  DeleteObjects: 3.228500 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 0.78 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6138 unused Assets / (5.0 MB). Loaded Objects now: 6847.
+Memory consumption went from 157.3 MB to 152.4 MB.
+Total: 11.524200 ms (FindLiveObjects: 0.573100 ms CreateObjectMapping: 0.409900 ms MarkObjects: 7.378500 ms  DeleteObjects: 3.161400 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 0.80 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6138 unused Assets / (4.8 MB). Loaded Objects now: 6847.
+Memory consumption went from 159.1 MB to 154.2 MB.
+Total: 11.031500 ms (FindLiveObjects: 0.809600 ms CreateObjectMapping: 0.806300 ms MarkObjects: 7.012900 ms  DeleteObjects: 2.401100 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 0.77 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6138 unused Assets / (4.9 MB). Loaded Objects now: 6847.
+Memory consumption went from 160.8 MB to 155.9 MB.
+Total: 13.979000 ms (FindLiveObjects: 0.983700 ms CreateObjectMapping: 0.902500 ms MarkObjects: 9.107200 ms  DeleteObjects: 2.975600 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 0.85 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6138 unused Assets / (5.0 MB). Loaded Objects now: 6847.
+Memory consumption went from 162.5 MB to 157.6 MB.
+Total: 10.905600 ms (FindLiveObjects: 0.590700 ms CreateObjectMapping: 0.446000 ms MarkObjects: 7.168800 ms  DeleteObjects: 2.698600 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 1.43 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6138 unused Assets / (4.9 MB). Loaded Objects now: 6847.
+Memory consumption went from 164.3 MB to 159.4 MB.
+Total: 17.703100 ms (FindLiveObjects: 1.001700 ms CreateObjectMapping: 1.367400 ms MarkObjects: 11.431400 ms  DeleteObjects: 3.901300 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 1.49 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6149 unused Assets / (4.9 MB). Loaded Objects now: 6855.
+Memory consumption went from 166.0 MB to 161.2 MB.
+Total: 32.654600 ms (FindLiveObjects: 1.727900 ms CreateObjectMapping: 1.328100 ms MarkObjects: 21.933400 ms  DeleteObjects: 7.662400 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time since last request: 805.876336 seconds.
+  path: Assets/Plugins/Demigiant/DOTween/Modules/DOTweenModuleSprite.cs
+  artifactKey: Guid(188918ab119d93148aa0de59ccf5286b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/Demigiant/DOTween/Modules/DOTweenModuleSprite.cs using Guid(188918ab119d93148aa0de59ccf5286b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '01eca2169ff5185445fccfb15e393e5d') in 0.0259168 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/Plugins/Demigiant/DOTween/Editor/Imgs
+  artifactKey: Guid(0034ebae0c2a9344e897db1160d71b6d) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/Demigiant/DOTween/Editor/Imgs using Guid(0034ebae0c2a9344e897db1160d71b6d) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'e7438aff7028c2d8dd3ae76b02ab73b5') in 0.0220167 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000040 seconds.
+  path: Assets/Plugins/Demigiant/DOTween/Modules
+  artifactKey: Guid(143604b8bad857d47a6f7cc7a533e2dc) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/Demigiant/DOTween/Modules using Guid(143604b8bad857d47a6f7cc7a533e2dc) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '09c2c922f3d0a2689467586415794797') in 0.0217535 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Plugins/Demigiant/DOTween/Editor/DOTweenEditor.dll.mdb
+  artifactKey: Guid(8f46310a8b0a8f04a92993c37c713243) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/Demigiant/DOTween/Editor/DOTweenEditor.dll.mdb using Guid(8f46310a8b0a8f04a92993c37c713243) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f643963bf2cf1724fd66fbf6c8667dcc') in 0.0162507 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Plugins/Demigiant/DOTween/Editor/Imgs/DOTweenMiniIcon.png
+  artifactKey: Guid(61521df2e071645488ba3d05e49289ae) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/Demigiant/DOTween/Editor/Imgs/DOTweenMiniIcon.png using Guid(61521df2e071645488ba3d05e49289ae) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'be2fe64ba7e861cf7835c5f153ed12b5') in 0.04085 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Plugins/Demigiant/DOTween/Modules/DOTweenModuleEPOOutline.cs
+  artifactKey: Guid(e944529dcaee98f4e9498d80e541d93e) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/Demigiant/DOTween/Modules/DOTweenModuleEPOOutline.cs using Guid(e944529dcaee98f4e9498d80e541d93e) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '9f5ca6f93c580ef6dd2cdbbe6ef72ebd') in 0.0204687 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000042 seconds.
+  path: Assets/Plugins/Demigiant/DOTween/DOTween.XML
+  artifactKey: Guid(34192c5e0d14aee43a0e86cc4823268a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/Demigiant/DOTween/DOTween.XML using Guid(34192c5e0d14aee43a0e86cc4823268a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd299a6bdcf08019ba94d2d1d339aeb69') in 0.0194952 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Plugins/Demigiant/DOTween/Editor/Imgs/Footer_dark.png
+  artifactKey: Guid(519694efe2bb2914788b151fbd8c01f4) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/Demigiant/DOTween/Editor/Imgs/Footer_dark.png using Guid(519694efe2bb2914788b151fbd8c01f4) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '62d7339d9be9f68f38653f9f00192f5d') in 0.05439 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Plugins
+  artifactKey: Guid(ea8a6e937b868614299e6a9187172e87) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins using Guid(ea8a6e937b868614299e6a9187172e87) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '48b2310b4557a271de2dcacfc0745696') in 0.027259 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/Plugins/Demigiant/DOTween/Modules/DOTweenModuleAudio.cs
+  artifactKey: Guid(b766d08851589514b97afb23c6f30a70) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/Demigiant/DOTween/Modules/DOTweenModuleAudio.cs using Guid(b766d08851589514b97afb23c6f30a70) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c0501e8072c6d28f79f3b639d82a8c57') in 0.0432881 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/Plugins/Demigiant/DOTween/Modules/DOTweenModuleUI.cs
+  artifactKey: Guid(a060394c03331a64392db53a10e7f2d1) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/Demigiant/DOTween/Modules/DOTweenModuleUI.cs using Guid(a060394c03331a64392db53a10e7f2d1) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c99b13873d8155c32608fbaa3356428d') in 0.0364156 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Plugins/Demigiant/DOTween/Editor/DOTweenUpgradeManager.dll.mdb
+  artifactKey: Guid(cee7901aa47968a46af805b3a7632bcc) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/Demigiant/DOTween/Editor/DOTweenUpgradeManager.dll.mdb using Guid(cee7901aa47968a46af805b3a7632bcc) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c371cad9a548d4edc08302e9312e7052') in 0.0195005 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Plugins/Demigiant/DOTween/Editor/DOTweenEditor.XML
+  artifactKey: Guid(2e2c6224d345d9249acfa6e8ef40bb2d) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/Demigiant/DOTween/Editor/DOTweenEditor.XML using Guid(2e2c6224d345d9249acfa6e8ef40bb2d) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '3171d87feca82dd310743506352afbb1') in 0.0287651 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Plugins/Demigiant
+  artifactKey: Guid(e8a95b926a4d8c849802043f498c770d) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/Demigiant using Guid(e8a95b926a4d8c849802043f498c770d) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd92c779e358179a776a4ff32351ddddd') in 0.0204854 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 1.20 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6149 unused Assets / (4.8 MB). Loaded Objects now: 6855.
+Memory consumption went from 131.9 MB to 127.1 MB.
+Total: 17.297200 ms (FindLiveObjects: 1.132900 ms CreateObjectMapping: 1.260400 ms MarkObjects: 11.292400 ms  DeleteObjects: 3.610000 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 0.81 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6149 unused Assets / (4.8 MB). Loaded Objects now: 6855.
+Memory consumption went from 133.6 MB to 128.8 MB.
+Total: 10.813300 ms (FindLiveObjects: 0.643300 ms CreateObjectMapping: 0.759500 ms MarkObjects: 7.056500 ms  DeleteObjects: 2.352700 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AssetImportWorker is now disconnected from the server
+Process exiting
+Exiting without the bug reporter. Application will terminate with return code 0
